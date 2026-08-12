@@ -1,0 +1,13 @@
+{
+  "bg": "#000000",
+  "card": "#000000",
+  "border": "#161618",
+  "text": "#878787",
+  "heading": "#cccccc",
+  "accent": "#ffb8d7",
+  "accent2": "#6229ae",
+  "link": "#2557a2",
+  "nsfw": "#ff0000",
+  "cardOp": 1,
+  "radius": 12
+}
